@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SmartStudentPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_accent_slate</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+
+        <item name="colorSecondary">@color/brand_accent_teal</item>
+        <item name="colorOnSecondary">@color/background_dark</item>
+        <item name="colorSecondaryContainer">@color/accent_mint</item>
+        <item name="colorOnSecondaryContainer">@color/background_dark</item>
+
+        <item name="colorTertiary">@color/brand_accent_deep_blue</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorOnBackground">@color/text_heading_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_heading_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_dark_alt</item>
+        <item name="colorOnSurfaceVariant">@color/text_body_dark</item>
+
+        <item name="colorOutline">@color/border_dark</item>
+        <item name="colorOutlineVariant">@color/border_dark_alt</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <item name="fontFamily">@font/lexend</item>
+        <item name="android:fontFamily">@font/lexend</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.SmartStudentPlanner.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.SmartStudentPlanner.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.SmartStudentPlanner.Large</item>
+    </style>
+</resources>

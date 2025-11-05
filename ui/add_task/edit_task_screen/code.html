@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Task</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#89A6D4",
+                        "background-light": "#F5F7FA",
+                        "background-dark": "#101922",
+                        "slate-blue": "#6A7E9C",
+                        "pastel-mint": "#A2E4B8",
+                        "pastel-lavender": "#D7BDE2",
+                        "pastel-peach": "#FAD7A0",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        select {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236A7E9C' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.75rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-blue">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-slate-blue flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-blue dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">New Task</h2>
+<div class="flex w-12 items-center justify-end">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Save</p>
+</div>
+</div>
+<main class="flex-1 px-4 py-6">
+<div class="space-y-6">
+<!-- Title Field -->
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-blue dark:text-gray-300 text-base font-medium leading-normal pb-2">Title</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-blue dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-slate-800 h-14 placeholder:text-slate-blue/60 p-4 text-base font-normal leading-normal" placeholder="e.g., Complete Chapter 5 Reading" value=""/>
+</label>
+<!-- Description Field -->
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-blue dark:text-gray-300 text-base font-medium leading-normal pb-2">Description</p>
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-blue dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-slate-800 min-h-36 placeholder:text-slate-blue/60 p-4 text-base font-normal leading-normal" placeholder="Add any additional notes here..."></textarea>
+</label>
+<!-- Subject/Category Section -->
+<div>
+<p class="text-slate-blue dark:text-gray-300 text-base font-medium leading-normal pb-3">Subject</p>
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-4 py-2 rounded-full text-sm font-medium bg-pastel-mint/30 text-green-800 dark:bg-pastel-mint/20 dark:text-pastel-mint">Mathematics</button>
+<button class="px-4 py-2 rounded-full text-sm font-medium bg-pastel-lavender/30 text-purple-800 dark:bg-pastel-lavender/20 dark:text-pastel-lavender ring-2 ring-primary">History</button>
+<button class="px-4 py-2 rounded-full text-sm font-medium bg-pastel-peach/30 text-orange-800 dark:bg-pastel-peach/20 dark:text-pastel-peach">Assignment</button>
+<button class="flex items-center justify-center size-9 rounded-full bg-white dark:bg-slate-800 text-slate-blue dark:text-gray-300 ring-1 ring-slate-blue/20 dark:ring-slate-700">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Settings List -->
+<div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden divide-y divide-slate-200 dark:divide-slate-700">
+<!-- Due Date -->
+<div class="flex items-center gap-4 px-4 min-h-16 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-slate-blue dark:text-gray-300 flex items-center justify-center rounded-lg bg-background-light dark:bg-slate-700 shrink-0 size-10">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<p class="text-slate-blue dark:text-white text-base font-normal leading-normal flex-1 truncate">Due Date</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-slate-blue dark:text-gray-300 text-base font-normal leading-normal">Select Date &amp; Time</p>
+<span class="material-symbols-outlined text-slate-blue/60 dark:text-gray-400">chevron_right</span>
+</div>
+</div>
+<!-- Set Reminder -->
+<div class="flex items-center gap-4 px-4 min-h-16 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-slate-blue dark:text-gray-300 flex items-center justify-center rounded-lg bg-background-light dark:bg-slate-700 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-slate-blue dark:text-white text-base font-normal leading-normal flex-1 truncate">Set Reminder</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-slate-200 dark:bg-slate-600 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white rtl:peer-checked:after:-translate-x-full"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- CTA Button -->
+<div class="p-4 pt-6 bg-background-light dark:bg-background-dark sticky bottom-0">
+<button class="w-full bg-primary text-white font-bold py-4 px-5 rounded-xl shadow-lg shadow-primary/20">Add Task</button>
+</div>
+</div>
+</body></html>

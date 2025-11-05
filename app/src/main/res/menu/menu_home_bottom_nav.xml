@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_tasks"
+        android:icon="@drawable/ic_nav_tasks"
+        android:title="@string/nav_tasks" />
+    <item
+        android:id="@+id/navigation_schedule"
+        android:icon="@drawable/ic_nav_schedule"
+        android:title="@string/nav_schedule" />
+    <item
+        android:id="@+id/navigation_reminders"
+        android:icon="@drawable/ic_nav_reminders"
+        android:title="@string/nav_reminders" />
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_person"
+        android:title="@string/nav_profile" />
+</menu>

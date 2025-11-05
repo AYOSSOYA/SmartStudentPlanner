@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette -->
+    <color name="brand_primary">#4A90E2</color>
+    <color name="brand_primary_muted">#4A6FA5</color>
+    <color name="brand_primary_tint">#334A90E2</color>
+    <color name="brand_accent_teal">#50E3C2</color>
+    <color name="brand_accent_teal_tint">#3350E3C2</color>
+    <color name="brand_accent_slate">#6A85B0</color>
+    <color name="brand_accent_slate_tint">#336A85B0</color>
+    <color name="brand_accent_deep_blue">#137FEC</color>
+    <color name="brand_accent_deep_blue_tint">#33137FEC</color>
+
+    <!-- Background & surfaces -->
+    <color name="background_light">#F4F7FA</color>
+    <color name="background_light_alt">#F8F9FA</color>
+    <color name="background_gradient_start">#E0F7FA</color>
+    <color name="background_gradient_end">#E1D5E7</color>
+    <color name="background_dark">#101922</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_light_muted">#F6F7F8</color>
+    <color name="surface_dark">#192734</color>
+    <color name="surface_dark_alt">#1C2A38</color>
+    <color name="surface_dark_profile">#1A242E</color>
+
+    <!-- Text -->
+    <color name="text_heading_light">#1D2C3F</color>
+    <color name="text_heading_dark">#E1E7EF</color>
+    <color name="text_body_light">#8A94A6</color>
+    <color name="text_body_light_alt">#617589</color>
+    <color name="text_body_dark">#A0AEC0</color>
+    <color name="text_primary_light">#333333</color>
+    <color name="text_primary_dark">#E0E0E0</color>
+    <color name="text_secondary_light">#757575</color>
+    <color name="text_secondary_dark">#A0A0A0</color>
+
+    <!-- Borders & outlines -->
+    <color name="border_light">#EAECEF</color>
+    <color name="border_light_alt">#DBE0E6</color>
+    <color name="border_dark">#2C3E50</color>
+    <color name="border_dark_alt">#4A4A4A</color>
+
+    <!-- Status & accents -->
+    <color name="accent_teal">#82CA9D</color>
+    <color name="accent_lavender">#A4A0E2</color>
+    <color name="accent_lavender_tint">#33A4A0E2</color>
+    <color name="accent_lavender_muted">#D7BDE2</color>
+    <color name="accent_peach">#FAD7A0</color>
+    <color name="accent_mint">#A2E4B8</color>
+
+    <!-- Priority indicators -->
+    <color name="priority_high">#E57373</color>
+    <color name="priority_medium">#FFB74D</color>
+    <color name="priority_low">#81C784</color>
+    <color name="danger_red">#EF5350</color>
+    <color name="danger_red_tint">#33EF5350</color>
+</resources>

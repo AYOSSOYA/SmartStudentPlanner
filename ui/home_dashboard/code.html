@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4A90E2",
+              "background-light": "#F4F7FA",
+              "background-dark": "#101922",
+              "card-light": "#FFFFFF",
+              "card-dark": "#192734",
+              "text-heading-light": "#1D2C3F",
+              "text-heading-dark": "#E1E7EF",
+              "text-body-light": "#8A94A6",
+              "text-body-dark": "#A0AEC0",
+              "accent": "#50E3C2"
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root">
+<div class="flex-grow pb-32">
+<!-- Top App Bar -->
+<div class="flex flex-col gap-2 bg-background-light dark:bg-background-dark p-4 pb-2 sticky top-0 z-10">
+<div class="flex h-12 items-center justify-between">
+<p class="text-text-heading-light dark:text-text-heading-dark tracking-light text-[28px] font-bold leading-tight">Good Morning, Alex!</p>
+<div class="flex size-12 shrink-0 items-center justify-center">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="User profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJUugJZQIWIR0mC0i4vMitU5awGjm-RD5m7WFyymoqt7FNynDJfn7NHTpew5dOLPyRsMhCUyRbw31K9EHAjx-7C7jllcjjbh6vp3agx3rGPLVaMRztuVIPBXZNbAyuhfbL8dOBW7v3IjeMfcxVrAVN02Bx834y1JkovncMVfviMxoqR9Oohh353pVP4MMX9dg5RJ3U1Zgw7PK44FSXN5RXySI6BBasZvdxiNJaUuczeU49gjFmdS0OjYeaBNMr-QRXeMYia_4R4Bni"/>
+</div>
+</div>
+</div>
+<!-- Stats Section -->
+<div class="p-4 pt-2">
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-6">
+<p class="text-text-heading-light dark:text-text-heading-dark text-base font-medium leading-normal">Today's Focus</p>
+<div class="flex gap-6 pt-2">
+<div class="flex flex-col gap-1">
+<p class="text-primary tracking-light text-3xl font-bold leading-tight">3</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Tasks Due Today</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-primary tracking-light text-3xl font-bold leading-tight">2</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Classes Remaining</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Up Next Section -->
+<div>
+<h3 class="text-text-heading-light dark:text-text-heading-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Up Next</h3>
+<div class="flex flex-col gap-3 px-4">
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-heading-light dark:text-text-heading-dark text-base font-medium leading-normal">Calculus II</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Science Hall, Rm 204</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">11:00 AM</p>
+</div>
+</div>
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-heading-light dark:text-text-heading-dark text-base font-medium leading-normal">Art History</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Fine Arts Bldg, Rm 112</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">2:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+<!-- What's Due Section -->
+<div class="mt-6">
+<h3 class="text-text-heading-light dark:text-text-heading-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">What's Due</h3>
+<div class="flex flex-col gap-3 px-4">
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">calculate</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-heading-light dark:text-text-heading-dark text-base font-medium leading-normal">Problem Set 5</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Calculus II</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Tomorrow</p>
+</div>
+</div>
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">edit_document</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-heading-light dark:text-text-heading-dark text-base font-medium leading-normal">Essay Outline</p>
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">English Lit</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-text-body-light dark:text-text-body-dark text-sm font-normal leading-normal">Friday</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<button class="absolute bottom-24 right-4 z-20 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-20 border-t border-gray-200/50 dark:border-gray-700/50 bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex h-20 max-w-md items-center justify-around px-2">
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">task_alt</span>
+<span class="text-xs font-medium">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-body-light dark:text-text-body-dark" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs font-medium">Schedule</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-body-light dark:text-text-body-dark" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Reminders</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-body-light dark:text-text-body-dark" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

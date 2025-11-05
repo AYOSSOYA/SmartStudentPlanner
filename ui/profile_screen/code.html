@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#6A85B0",
+              "accent": "#4F9A94",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101922",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#1A242E",
+              "text-primary-light": "#333333",
+              "text-primary-dark": "#E0E0E0",
+              "text-secondary-light": "#757575",
+              "text-secondary-dark": "#A0A0A0",
+              "border-light": "#EAEAEA",
+              "border-dark": "#2E3A47",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-surface-light dark:bg-surface-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-start text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12 text-text-primary-light dark:text-text-primary-dark">Profile</h2>
+</div>
+<main class="flex-1 px-4 pt-4 pb-8 space-y-6">
+<!-- Profile Header -->
+<div class="flex w-full flex-col gap-4 items-center bg-surface-light dark:bg-surface-dark p-6 rounded-xl">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32" data-alt="Student's avatar with a light blue background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6VgFMlR5kWZ7DaciXChOzMV4wSthl51EIU9HsEXNwOa7hbrUBngf7ylbne9KRIlXqkMd1j0Ca2bXX23XVTUwFDh2lNYHA7_0cnBw7pa8aindqKbS3bwVHLzx5hOGzz1zXGZyatNDPOSM2ogJNOId4ZzIPgIyKz_LOCUaLv3ib4U_d48HS-4fKYr71bCZBjE6ZhNof7Tren5_iaZon7yYe_We1bA53xfNFaqhYJqs2_Mx4twXLAi7AggZqSNT5JJj6LOuhlWf54H-w");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-text-primary-light dark:text-text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Alex Martinez</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal text-center">alex.martinez@university.edu</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px]">
+<span class="truncate">Edit Profile</span>
+</button>
+</div>
+<!-- Account Settings Section -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Account Settings</h3>
+<div class="flex flex-col">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-border-light dark:border-border-dark">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1 truncate">Notifications</p>
+</div>
+<div class="shrink-0">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-10">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1 truncate">Account Security</p>
+</div>
+<div class="shrink-0">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Appearance & Preferences Section -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Appearance &amp; Preferences</h3>
+<div class="flex flex-col">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-border-light dark:border-border-dark">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-10">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1 truncate">Dark Mode</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white rtl:peer-checked:after:-translate-x-full"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1 truncate">Language</p>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal">English</p>
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Support & Actions Section -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden">
+<div class="flex flex-col">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-border-light dark:border-border-dark">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-10">
+<span class="material-symbols-outlined">help_outline</span>
+</div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1 truncate">Help &amp; Support</p>
+</div>
+<div class="shrink-0">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-500/20 shrink-0 size-10">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<p class="text-red-500 text-base font-bold leading-normal flex-1 truncate">Logout</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

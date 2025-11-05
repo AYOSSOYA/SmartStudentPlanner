@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Smart Student Planner</string>
+
+    <!-- Navigation -->
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common content descriptions -->
+    <string name="content_desc_user_avatar">User profile avatar</string>
+    <string name="content_desc_class_icon">Class icon</string>
+    <string name="content_desc_task_icon">Task icon</string>
+    <string name="content_desc_add_quick_action">Add a new item</string>
+    <string name="content_desc_add_task">Add a new task</string>
+    <string name="content_desc_add_schedule_item">Add a schedule entry</string>
+    <string name="content_desc_add_reminder">Create a new reminder</string>
+    <string name="content_desc_open_navigation">Open navigation</string>
+    <string name="content_desc_view_notifications">View notifications</string>
+    <string name="content_desc_search_tasks">Search tasks</string>
+    <string name="content_desc_filter_tasks">Filter tasks</string>
+    <string name="content_desc_filter_reminders">Filter reminders</string>
+    <string name="content_desc_navigate_back">Navigate back</string>
+    <string name="content_desc_navigate_forward">Navigate forward</string>
+
+    <!-- Home dashboard -->
+    <string name="home_greeting_title">Good Morning, Alex!</string>
+    <string name="home_today_focus">Today\'s Focus</string>
+    <string name="home_tasks_due_count">3</string>
+    <string name="home_tasks_due_label">Tasks Due Today</string>
+    <string name="home_classes_remaining_count">2</string>
+    <string name="home_classes_remaining_label">Classes Remaining</string>
+    <string name="home_up_next_header">Up Next</string>
+    <string name="home_up_next_calc_title">Calculus II</string>
+    <string name="home_up_next_calc_subtitle">Science Hall, Rm 204</string>
+    <string name="home_up_next_calc_time">11:00 AM</string>
+    <string name="home_up_next_art_title">Art History</string>
+    <string name="home_up_next_art_subtitle">Fine Arts Bldg, Rm 112</string>
+    <string name="home_up_next_art_time">2:00 PM</string>
+    <string name="home_whats_due_header">What\'s Due</string>
+    <string name="home_whats_due_problem_set_title">Problem Set 5</string>
+    <string name="home_whats_due_problem_set_subtitle">Calculus II</string>
+    <string name="home_whats_due_problem_set_time">Tomorrow</string>
+    <string name="home_whats_due_essay_title">Essay Outline</string>
+    <string name="home_whats_due_essay_subtitle">English Lit</string>
+    <string name="home_whats_due_essay_time">Friday</string>
+
+    <!-- Sign up -->
+    <string name="content_desc_academic_icon">Academic icon</string>
+    <string name="sign_up_title">Create Your Account</string>
+    <string name="sign_up_subtitle">Let\'s get you started with your student journey.</string>
+    <string name="sign_up_full_name_label">Full Name</string>
+    <string name="sign_up_email_label">Email Address</string>
+    <string name="sign_up_password_label">Password</string>
+    <string name="sign_up_confirm_password_label">Confirm Password</string>
+    <string name="sign_up_primary_cta">Sign Up</string>
+    <string name="sign_up_divider_label">OR</string>
+    <string name="sign_up_google_cta">Sign up with Google</string>
+    <string name="sign_up_apple_cta">Sign up with Apple</string>
+    <string name="sign_up_existing_account">Already have an account? Log In</string>
+
+    <!-- Tasks -->
+    <string name="tasks_screen_title">Upcoming</string>
+    <string name="tasks_biology_midterm_title">Study for Biology Midterm</string>
+    <string name="tasks_biology_midterm_due">Due: Tomorrow</string>
+    <string name="tasks_biology_midterm_course">BIO-203</string>
+    <string name="tasks_calculus_homework_title">Complete Calculus Homework</string>
+    <string name="tasks_calculus_homework_due">Due: Oct 26</string>
+    <string name="tasks_calculus_homework_course">MATH-101</string>
+    <string name="tasks_history_chapter_title">Read Chapter 5 of History</string>
+    <string name="tasks_history_chapter_due">Due: Nov 2</string>
+    <string name="tasks_history_chapter_course">HIST-110</string>
+
+    <!-- Schedule -->
+    <string name="schedule_date_range">October 21-27</string>
+    <string name="schedule_tab_mon">Mon</string>
+    <string name="schedule_tab_tue">Tue</string>
+    <string name="schedule_tab_wed">Wed</string>
+    <string name="schedule_tab_thu">Thu</string>
+    <string name="schedule_tab_fri">Fri</string>
+    <string name="schedule_tab_sat">Sat</string>
+    <string name="schedule_tab_sun">Sun</string>
+    <string name="schedule_time_9am">09 AM</string>
+    <string name="schedule_time_10am">10 AM</string>
+    <string name="schedule_time_11am">11 AM</string>
+    <string name="schedule_time_noon">12 PM</string>
+    <string name="schedule_time_1pm">01 PM</string>
+    <string name="schedule_time_2pm">02 PM</string>
+    <string name="schedule_calculus_title">Advanced Calculus</string>
+    <string name="schedule_calculus_time">10:00 AM - 11:30 AM</string>
+    <string name="schedule_calculus_location">Building 4, Room 201</string>
+    <string name="schedule_quantum_title">Quantum Physics</string>
+    <string name="schedule_quantum_time">1:00 PM - 2:30 PM</string>
+    <string name="schedule_quantum_location">Science Hall, Room 105</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">Upcoming Reminders</string>
+    <string name="reminders_section_today">Today</string>
+    <string name="reminders_today_report_title">Submit Physics Lab Report</string>
+    <string name="reminders_today_report_course">PHYS-101</string>
+    <string name="reminders_today_report_due">Tomorrow, 11:59 PM</string>
+    <string name="reminders_section_this_week">This Week</string>
+    <string name="reminders_week_reading_title">Complete Chapter 5 Reading</string>
+    <string name="reminders_week_reading_course">History 204</string>
+    <string name="reminders_week_reading_due">Oct 26, 9:00 AM</string>
+    <string name="reminders_week_calculus_title">Study for Calculus Midterm</string>
+    <string name="reminders_week_calculus_course">MATH-210</string>
+    <string name="reminders_week_calculus_due">Oct 28, 6:00 PM</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_user_name">Alex Martinez</string>
+    <string name="profile_user_email">alex.martinez@university.edu</string>
+    <string name="profile_edit_button">Edit Profile</string>
+    <string name="profile_account_settings">Account Settings</string>
+    <string name="profile_item_notifications">Notifications</string>
+    <string name="profile_item_security">Account Security</string>
+    <string name="profile_preferences_header">Appearance &amp; Preferences</string>
+    <string name="profile_item_dark_mode">Dark Mode</string>
+    <string name="profile_item_language">Language</string>
+    <string name="profile_default_language">English</string>
+    <string name="profile_item_support">Help &amp; Support</string>
+    <string name="profile_item_logout">Logout</string>
+
+    <!-- Edit Task -->
+    <string name="edit_task_title">New Task</string>
+    <string name="edit_task_save_action">Save</string>
+    <string name="edit_task_field_title">Title</string>
+    <string name="edit_task_field_description">Description</string>
+    <string name="edit_task_subject_label">Subject</string>
+    <string name="edit_task_chip_math">Mathematics</string>
+    <string name="edit_task_chip_history">History</string>
+    <string name="edit_task_chip_assignment">Assignment</string>
+    <string name="edit_task_chip_add">Add subject</string>
+    <string name="edit_task_due_date">Due Date</string>
+    <string name="edit_task_due_date_placeholder">Select Date &amp; Time</string>
+    <string name="edit_task_reminder">Set Reminder</string>
+    <string name="edit_task_primary_cta">Add Task</string>
+</resources>

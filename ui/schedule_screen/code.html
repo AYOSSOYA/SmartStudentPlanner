@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Weekly Timetable</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4A90E2",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101922",
+              "card-light": "#FFFFFF",
+              "card-dark": "#192734",
+              "text-primary-light": "#333333",
+              "text-primary-dark": "#E0E0E0",
+              "text-secondary-light": "#888888",
+              "text-secondary-dark": "#A0A0A0",
+              "border-light": "#EAECEF",
+              "border-dark": "#2C3E50",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 bg-background-light dark:bg-background-dark pt-4">
+<div class="flex items-center px-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-text-primary-light dark:text-text-primary-dark">menu</span>
+</div>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">October 21-27</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-text-primary-light dark:text-text-primary-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tabs for Days -->
+<div class="sticky top-[72px] z-10 bg-background-light dark:bg-background-dark">
+<div class="flex border-b border-border-light dark:border-border-dark px-4 gap-2 justify-between overflow-x-auto">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Mon</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Tue</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Wed</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Thu</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Fri</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Sat</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 px-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Sun</p>
+</a>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6">
+<div class="flex gap-4">
+<!-- Timeline -->
+<div class="flex flex-col items-center w-12 shrink-0 space-y-12 pt-1">
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">09 AM</span>
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">10 AM</span>
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">11 AM</span>
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">12 PM</span>
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">01 PM</span>
+<span class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">02 PM</span>
+</div>
+<!-- Class List -->
+<div class="flex-1 space-y-4">
+<!-- Class Card 1 -->
+<div class="flex bg-card-light dark:bg-card-dark rounded-xl shadow-sm overflow-hidden">
+<div class="w-1.5 bg-[#82ca9d] shrink-0"></div> <!-- Mint Green Accent -->
+<div class="flex flex-col justify-center p-4 gap-0.5 flex-1">
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-normal">Advanced Calculus</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">10:00 AM - 11:30 AM</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Building 4, Room 201</p>
+</div>
+</div>
+<!-- Class Card 2 -->
+<div class="flex bg-card-light dark:bg-card-dark rounded-xl shadow-sm overflow-hidden">
+<div class="w-1.5 bg-[#a4a0e2] shrink-0"></div> <!-- Lavender Accent -->
+<div class="flex flex-col justify-center p-4 gap-0.5 flex-1">
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-normal">Quantum Physics</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">1:00 PM - 2:30 PM</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Science Hall, Room 105</p>
+</div>
+</div>
+<!-- Empty State Example (Uncomment to view) -->
+<!-- 
+                    <div class="flex flex-col pt-16 items-center justify-center">
+                        <div class="flex flex-col items-center gap-6 text-center">
+                            <img src="https://storage.googleapis.com/pai-images/49340c4a4f8942b08a6580f4f4691456.png" class="w-48 h-48" data-alt="A simple illustration of a person relaxing in a park."/>
+                            <div class="flex max-w-[480px] flex-col items-center gap-2">
+                                <p class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em]">No classes today</p>
+                                <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Enjoy your day off!</p>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6">
+<button class="flex size-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined !text-3xl">add</span>
+</button>
+</div>
+</div>
+</body></html>
