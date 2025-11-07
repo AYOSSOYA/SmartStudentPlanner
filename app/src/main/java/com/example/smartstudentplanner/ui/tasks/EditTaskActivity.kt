@@ -6,6 +6,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.smartstudentplanner.R
 import com.example.smartstudentplanner.databinding.ActivityEditTaskBinding
 
 class EditTaskActivity : AppCompatActivity() {
@@ -37,24 +38,29 @@ class EditTaskActivity : AppCompatActivity() {
     private fun setupListeners() {
         binding.editTaskBackButton.setOnClickListener { finish() }
 
-        val saveClick: (String) -> Unit = { message ->
-            Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
-        }
-
         binding.editTaskSave.setOnClickListener {
-            saveClick("Task saved")
+            showMessage(getString(R.string.toast_task_saved))
         }
         binding.editTaskPrimaryAction.setOnClickListener {
-            saveClick("Task added")
+            showMessage(getString(R.string.toast_task_added))
         }
         binding.editTaskDueDateRow.setOnClickListener {
-            Toast.makeText(this, "Date picker coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_date_picker))
         }
         binding.editTaskReminderRow.setOnClickListener {
             binding.editTaskReminderSwitch.toggle()
         }
         binding.chipAddSubject.setOnClickListener {
-            Toast.makeText(this, "Custom subjects coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_custom_subject))
         }
+        listOf(binding.chipMath, binding.chipHistory, binding.chipAssignment).forEach { chip ->
+            chip.setOnClickListener {
+                showMessage(getString(R.string.toast_feature_coming_soon))
+            }
+        }
+    }
+
+    private fun showMessage(message: String) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
     }
 }

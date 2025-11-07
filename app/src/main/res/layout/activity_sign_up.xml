@@ -39,7 +39,7 @@
                     android:layout_height="match_parent"
                     android:contentDescription="@string/content_desc_academic_icon"
                     android:src="@drawable/ic_school"
-                    android:tint="@color/white" />
+                    app:tint="@color/white" />
             </FrameLayout>
 
             <TextView
@@ -238,6 +238,8 @@
                 app:iconGravity="textStart"
                 app:iconPadding="12dp"
                 app:iconTint="@android:color/transparent" />
+
+
 
             <TextView
                 android:id="@+id/signInLink"

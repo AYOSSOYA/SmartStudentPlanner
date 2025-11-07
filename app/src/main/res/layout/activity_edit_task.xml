@@ -11,7 +11,7 @@
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/editTaskToolbar"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
+        android:layout_height="60dp"
         android:background="?attr/colorSurface"
         android:paddingHorizontal="16dp"
         android:paddingTop="12dp"

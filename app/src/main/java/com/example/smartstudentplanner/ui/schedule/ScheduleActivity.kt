@@ -6,6 +6,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.smartstudentplanner.R
 import com.example.smartstudentplanner.databinding.ActivityScheduleBinding
 
 class ScheduleActivity : AppCompatActivity() {
@@ -31,13 +32,13 @@ class ScheduleActivity : AppCompatActivity() {
 
     private fun setupInteractions() {
         binding.scheduleFab.setOnClickListener {
-            Toast.makeText(this, "Add schedule coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.scheduleMenuButton.setOnClickListener {
-            Toast.makeText(this, "Navigation drawer coming soon", Toast.LENGTH_SHORT).show()
+            openNavigationMenu()
         }
         binding.scheduleNotificationsButton.setOnClickListener {
-            Toast.makeText(this, "Notifications coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         listOf(
             binding.tabMonday,
@@ -49,8 +50,24 @@ class ScheduleActivity : AppCompatActivity() {
             binding.tabSunday
         ).forEach { tab ->
             tab.setOnClickListener {
-                Toast.makeText(this, "${tab.text} schedule coming soon", Toast.LENGTH_SHORT).show()
+                showMessage(getString(R.string.toast_view_schedule_item, tab.text))
             }
         }
+
+        binding.scheduleCardCalculus.setOnClickListener {
+            showMessage(getString(R.string.toast_view_schedule_item, binding.scheduleCalculusTitle.text))
+        }
+
+        binding.scheduleCardPhysics.setOnClickListener {
+            showMessage(getString(R.string.toast_view_schedule_item, binding.schedulePhysicsTitle.text))
+        }
+    }
+
+    private fun showMessage(message: String) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
+    }
+
+    private fun openNavigationMenu() {
+        showMessage(getString(R.string.toast_navigation_tasks))
     }
 }

@@ -3,10 +3,12 @@ package com.example.smartstudentplanner.ui.reminders
 import android.graphics.Paint
 import android.os.Bundle
 import android.widget.Toast
+import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.smartstudentplanner.R
 import com.example.smartstudentplanner.databinding.ActivityRemindersBinding
 
 class RemindersActivity : AppCompatActivity() {
@@ -33,24 +35,86 @@ class RemindersActivity : AppCompatActivity() {
 
     private fun initializeCompletedState() {
         binding.reminderWeekCheckboxTwo.isChecked = true
-        listOf(
-            binding.reminderWeekTitleTwo,
-            binding.reminderWeekCourseTwo,
-            binding.reminderWeekDueTwo
-        ).forEach { textView ->
-            textView.paintFlags = textView.paintFlags or Paint.STRIKE_THRU_TEXT_FLAG
-        }
+        updateStrikeThrough(
+            listOf(
+                binding.reminderWeekTitleTwo,
+                binding.reminderWeekCourseTwo,
+                binding.reminderWeekDueTwo
+            ),
+            true
+        )
     }
 
     private fun setupInteractions() {
         binding.remindersFab.setOnClickListener {
-            Toast.makeText(this, "Add reminder coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.remindersMenuButton.setOnClickListener {
-            Toast.makeText(this, "Navigation drawer coming soon", Toast.LENGTH_SHORT).show()
+            openNavigationMenu()
         }
         binding.remindersFilterButton.setOnClickListener {
-            Toast.makeText(this, "Filter reminders coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
+
+        setupReminderCard(
+            binding.reminderTodayCard,
+            binding.reminderTodayCheckbox,
+            binding.reminderTodayTitle.text,
+            emptyList()
+        )
+        setupReminderCard(
+            binding.reminderWeekCardOne,
+            binding.reminderWeekCheckboxOne,
+            binding.reminderWeekTitleOne.text,
+            emptyList()
+        )
+        setupReminderCard(
+            binding.reminderWeekCardTwo,
+            binding.reminderWeekCheckboxTwo,
+            binding.reminderWeekTitleTwo.text,
+            listOf(
+                binding.reminderWeekTitleTwo,
+                binding.reminderWeekCourseTwo,
+                binding.reminderWeekDueTwo
+            )
+        )
+    }
+
+    private fun setupReminderCard(
+        card: com.google.android.material.card.MaterialCardView,
+        checkBox: com.google.android.material.checkbox.MaterialCheckBox,
+        title: CharSequence?,
+        strikeTargets: List<TextView>
+    ) {
+        card.setOnClickListener {
+            showMessage(getString(R.string.toast_navigation_reminders))
+        }
+        checkBox.setOnCheckedChangeListener { _, isChecked ->
+            val message = if (isChecked) {
+                getString(R.string.toast_reminder_complete, title ?: "")
+            } else {
+                getString(R.string.toast_reminder_incomplete, title ?: "")
+            }
+            showMessage(message)
+            updateStrikeThrough(strikeTargets, isChecked)
+        }
+    }
+
+    private fun updateStrikeThrough(targets: List<TextView>, strike: Boolean) {
+        targets.forEach { textView ->
+            textView.paintFlags = if (strike) {
+                textView.paintFlags or Paint.STRIKE_THRU_TEXT_FLAG
+            } else {
+                textView.paintFlags and Paint.STRIKE_THRU_TEXT_FLAG.inv()
+            }
+        }
+    }
+
+    private fun showMessage(message: String) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
+    }
+
+    private fun openNavigationMenu() {
+        showMessage(getString(R.string.toast_navigation_reminders))
     }
 }

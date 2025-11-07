@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.smartstudentplanner.R
 import com.example.smartstudentplanner.databinding.ActivityTasksBinding
 
 class TasksActivity : AppCompatActivity() {
@@ -35,10 +36,52 @@ class TasksActivity : AppCompatActivity() {
             startActivity(Intent(this, EditTaskActivity::class.java))
         }
         binding.taskSearchButton.setOnClickListener {
-            Toast.makeText(this, "Search coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.taskFilterButton.setOnClickListener {
-            Toast.makeText(this, "Filters coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
+        setupTaskCards()
+    }
+
+    private fun setupTaskCards() {
+        handleTaskCard(
+            binding.taskCardHigh,
+            binding.taskCheckboxHigh,
+            binding.taskHighTitle.text
+        )
+        handleTaskCard(
+            binding.taskCardMedium,
+            binding.taskCheckboxMedium,
+            binding.taskMediumTitle.text
+        )
+        handleTaskCard(
+            binding.taskCardLow,
+            binding.taskCheckboxLow,
+            binding.taskLowTitle.text
+        )
+    }
+
+    private fun handleTaskCard(
+        card: com.google.android.material.card.MaterialCardView,
+        checkBox: com.google.android.material.checkbox.MaterialCheckBox,
+        title: CharSequence?
+    ) {
+        card.setOnClickListener {
+            showMessage(getString(R.string.toast_edit_task, title ?: ""))
+            startActivity(Intent(this, EditTaskActivity::class.java))
+        }
+        checkBox.setOnCheckedChangeListener { _, isChecked ->
+            val message = if (isChecked) {
+                getString(R.string.toast_task_complete, title ?: "")
+            } else {
+                getString(R.string.toast_task_incomplete, title ?: "")
+            }
+            showMessage(message)
+        }
+    }
+
+    private fun showMessage(message: String) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
     }
 }

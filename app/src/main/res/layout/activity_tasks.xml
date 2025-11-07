@@ -12,7 +12,7 @@
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/tasksToolbar"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
+        android:layout_height="60dp"
         android:background="?attr/colorSurface"
         android:paddingHorizontal="16dp"
         android:paddingTop="12dp"
@@ -42,8 +42,8 @@
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="8dp"
             android:src="@drawable/ic_search"
-            android:tint="?attr/colorOnSurface"
-            app:backgroundTint="@android:color/transparent" />
+            app:backgroundTint="@android:color/transparent"
+            app:tint="?attr/colorOnSurface" />
 
         <ImageButton
             android:id="@+id/taskFilterButton"

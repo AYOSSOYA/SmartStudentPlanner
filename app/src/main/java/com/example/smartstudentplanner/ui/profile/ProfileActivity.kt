@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.smartstudentplanner.R
 import com.example.smartstudentplanner.databinding.ActivityProfileBinding
 
 class ProfileActivity : AppCompatActivity() {
@@ -39,6 +40,9 @@ class ProfileActivity : AppCompatActivity() {
 
     private fun setupInteractions() {
         binding.profileBackButton.setOnClickListener { finish() }
+        binding.profileEditButton.setOnClickListener {
+            showMessage(getString(R.string.toast_profile_edit))
+        }
 
         binding.profileDarkModeSwitch.setOnCheckedChangeListener { _, isChecked ->
             val mode = if (isChecked) {
@@ -50,19 +54,23 @@ class ProfileActivity : AppCompatActivity() {
         }
 
         binding.profileItemNotifications.setOnClickListener {
-            Toast.makeText(this, "Notification settings coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.profileItemSecurity.setOnClickListener {
-            Toast.makeText(this, "Security settings coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.profileItemLanguage.setOnClickListener {
-            Toast.makeText(this, "Language picker coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.profileItemSupport.setOnClickListener {
-            Toast.makeText(this, "Help center coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
         binding.profileItemLogout.setOnClickListener {
-            Toast.makeText(this, "Logout coming soon", Toast.LENGTH_SHORT).show()
+            showMessage(getString(R.string.toast_feature_coming_soon))
         }
+    }
+
+    private fun showMessage(message: String) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
     }
 }

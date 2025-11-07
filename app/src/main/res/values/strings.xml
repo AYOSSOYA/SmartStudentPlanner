@@ -58,6 +58,7 @@
     <string name="sign_up_google_cta">Sign up with Google</string>
     <string name="sign_up_apple_cta">Sign up with Apple</string>
     <string name="sign_up_existing_account">Already have an account? Log In</string>
+    <string name="sign_up_success_message">Welcome aboard, %1$s!</string>
 
     <!-- Tasks -->
     <string name="tasks_screen_title">Upcoming</string>
@@ -136,4 +137,35 @@
     <string name="edit_task_due_date_placeholder">Select Date &amp; Time</string>
     <string name="edit_task_reminder">Set Reminder</string>
     <string name="edit_task_primary_cta">Add Task</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Log in to your account to continue.</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_email_placeholder">Enter your email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_placeholder">Enter your password</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_primary_cta">Log In</string>
+    <string name="login_create_account_prompt">Don’t have an account? <annotation key="signup">Sign Up</annotation></string>
+    <string name="validation_field_required">Please complete this field.</string>
+    <string name="validation_email_invalid">Enter a valid email address.</string>
+    <string name="validation_password_short">Password must be at least 6 characters.</string>
+    <string name="validation_password_mismatch">Passwords do not match.</string>
+    <string name="toast_password_reset">Password reset instructions are coming soon.</string>
+    <string name="toast_navigation_schedule">Opening schedule…</string>
+    <string name="toast_navigation_tasks">Opening tasks…</string>
+    <string name="toast_navigation_reminders">Opening reminders…</string>
+    <string name="toast_profile_edit">Profile editing coming soon.</string>
+    <string name="toast_edit_task">Editing %1$s.</string>
+    <string name="toast_view_schedule_item">Viewing %1$s.</string>
+    <string name="toast_task_complete">Marked "%1$s" as complete.</string>
+    <string name="toast_task_incomplete">Marked "%1$s" as pending.</string>
+    <string name="toast_reminder_complete">Marked reminder "%1$s" as done.</string>
+    <string name="toast_reminder_incomplete">Reminder "%1$s" pending.</string>
+    <string name="toast_feature_coming_soon">Feature coming soon.</string>
+    <string name="toast_task_saved">Task saved.</string>
+    <string name="toast_task_added">Task added.</string>
+    <string name="toast_date_picker">Date picker coming soon.</string>
+    <string name="toast_custom_subject">Subject management coming soon.</string>
 </resources>
